@@ -1,3 +1,13 @@
+# 📚 Sistem Informasi Perpustakaan Laravel - Pertemuan 11
+
+## 👤 Identitas
+
+- **Nama:** Laelatul Hidayah
+- **NIM:** 60324009
+- **Program Studi:** Informatika
+- **Fakultas:** SainTek
+- **Universitas:** UIN K.H. Abdurrahman Wahid Pekalongan
+- 
 <img width="1107" height="528" alt="image" src="https://github.com/user-attachments/assets/cae9386b-8480-4397-bbe8-c7bb825f130d" />
 <img width="925" height="383" alt="image" src="https://github.com/user-attachments/assets/d237f5e4-7011-45a4-92f0-8b43ad9d297f" />
 <img width="676" height="698" alt="dokumentasi cmd pertemuan 10" src="https://github.com/user-attachments/assets/be69028f-67fa-4a06-bda6-4d4c4908e624" />
